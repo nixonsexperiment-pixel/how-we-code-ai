@@ -32,3 +32,5 @@ Try it: The AI Agent Factory — $1.99 on Google Play.
 Free Study Aid samples — Gear Head and Mister Fix It — at forefrontsoftwareconsulting.com
 
 Forefront Software Consulting LLC — Using innovation to innovate the World.
+
+Connect with Joe on LinkedIn: https://www.linkedin.com/in/joseph-jones-8465a6354/
