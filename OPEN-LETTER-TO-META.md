@@ -30,3 +30,9 @@ And one last thing, because it deserves saying out loud: this letter was written
 Joseph Michael Jones
 Owner, Forefront Software Consulting LLC
 joe@forefrontsoftwareconsulting.com · (304) 203-4113 · forefrontsoftwareconsulting.com
+
+---
+
+**Follow-up, added by Joe the same day:**
+
+And one more thing. You replaced the phone book. Every business used to be listed free, in front of everybody. Now you hold the book, you know you've got a monopoly — and you charge us to be seen in it. So now I'm going to sue you.
