@@ -34,3 +34,9 @@ Free Study Aid samples — Gear Head and Mister Fix It — at forefrontsoftwarec
 Forefront Software Consulting LLC — Using innovation to innovate the World.
 
 Connect with Joe on LinkedIn: https://www.linkedin.com/in/joseph-jones-8465a6354/
+
+## New on the shelf — The Steward: Cyber Security Watchdog
+
+![The Steward holding the Cyber Security Watchdog's leash](images/cyber-security-watchdog.jpg)
+
+The newest Steward build in The AI Agent Factory, standing right beside the Team Coordinator and the Research Coordinator. He watches your logs, proves every pattern on mock logs before he trusts it, and names the addresses the trouble came from. **He barks — he never bites.** Blocking is always the owner's act, on the owner's word. Same locked Steward core, with a security layer — and the bark-only law is part of that layer, not a setting an owner can switch off.
